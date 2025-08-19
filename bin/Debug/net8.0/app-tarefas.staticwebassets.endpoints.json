@@ -2223,7 +2223,7 @@
       ]
     },
     {
-      "Route": "app-tarefas.ctlj1r0zaj.styles.css",
+      "Route": "app-tarefas.smrx1wx98p.styles.css",
       "AssetFile": "app-tarefas.styles.css",
       "Selectors": [],
       "ResponseHeaders": [
@@ -2237,7 +2237,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "1399"
+          "Value": "1669"
         },
         {
           "Name": "Content-Type",
@@ -2245,21 +2245,21 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"0F0AXV9zaR7k5tKoJ6UQXJkU8MhFEZYBwKAUwd+0GgI=\""
+          "Value": "\"3ITMJ7CuR2CjcjrqTKjKqk7+Ro1BLmOzc6RPtFo85wk=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 11 Aug 2025 19:47:25 GMT"
+          "Value": "Mon, 18 Aug 2025 19:37:30 GMT"
         }
       ],
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "ctlj1r0zaj"
+          "Value": "smrx1wx98p"
         },
         {
           "Name": "integrity",
-          "Value": "sha256-0F0AXV9zaR7k5tKoJ6UQXJkU8MhFEZYBwKAUwd+0GgI="
+          "Value": "sha256-3ITMJ7CuR2CjcjrqTKjKqk7+Ro1BLmOzc6RPtFo85wk="
         },
         {
           "Name": "label",
@@ -2282,7 +2282,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "1399"
+          "Value": "1669"
         },
         {
           "Name": "Content-Type",
@@ -2290,62 +2290,17 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"0F0AXV9zaR7k5tKoJ6UQXJkU8MhFEZYBwKAUwd+0GgI=\""
+          "Value": "\"3ITMJ7CuR2CjcjrqTKjKqk7+Ro1BLmOzc6RPtFo85wk=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 11 Aug 2025 19:47:25 GMT"
+          "Value": "Mon, 18 Aug 2025 19:37:30 GMT"
         }
       ],
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-0F0AXV9zaR7k5tKoJ6UQXJkU8MhFEZYBwKAUwd+0GgI="
-        }
-      ]
-    },
-    {
-      "Route": "css/site.c2tiyv64ts.css",
-      "AssetFile": "css/site.css",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "362"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/css"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"pAGv4ietcJNk/EwsQZ5BN9+K4MuNYS2a9wl4Jw+q9D0=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Wed, 06 Aug 2025 18:12:34 GMT"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "c2tiyv64ts"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-pAGv4ietcJNk/EwsQZ5BN9+K4MuNYS2a9wl4Jw+q9D0="
-        },
-        {
-          "Name": "label",
-          "Value": "css/site.css"
+          "Value": "sha256-3ITMJ7CuR2CjcjrqTKjKqk7+Ro1BLmOzc6RPtFo85wk="
         }
       ]
     },
@@ -2364,7 +2319,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "362"
+          "Value": "2283"
         },
         {
           "Name": "Content-Type",
@@ -2372,17 +2327,62 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"pAGv4ietcJNk/EwsQZ5BN9+K4MuNYS2a9wl4Jw+q9D0=\""
+          "Value": "\"dNX6SS/XXRJ7aXeZENhVZZHRn48JSluAhUcEXuk8O9w=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 06 Aug 2025 18:12:34 GMT"
+          "Value": "Mon, 18 Aug 2025 17:08:49 GMT"
         }
       ],
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-pAGv4ietcJNk/EwsQZ5BN9+K4MuNYS2a9wl4Jw+q9D0="
+          "Value": "sha256-dNX6SS/XXRJ7aXeZENhVZZHRn48JSluAhUcEXuk8O9w="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.kkx27monqw.css",
+      "AssetFile": "css/site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2283"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"dNX6SS/XXRJ7aXeZENhVZZHRn48JSluAhUcEXuk8O9w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 18 Aug 2025 17:08:49 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "kkx27monqw"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-dNX6SS/XXRJ7aXeZENhVZZHRn48JSluAhUcEXuk8O9w="
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css"
         }
       ]
     },

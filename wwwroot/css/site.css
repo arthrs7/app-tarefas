@@ -19,4 +19,92 @@ html {
 
 body {
   margin-bottom: 60px;
+  --primary-color: #4a90e2;
+  --secondary-color: #50e3c2;
+  --background-color: #f8f9fa;
+  --card-background: #ffffff;
+  --text-color: #333;
+  --text-light: #888;
+  --border-color: #e9ecef;
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+.navbar {
+    background-color: var(--card-background);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.main-content {
+    padding-top: 2rem;
+}
+
+/* Estilo dos Cards do Dashboard */
+.dashboard-card {
+    background-color: var(--card-background);
+    border: none;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    padding: 1.5rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-card .icon {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    opacity: 0.7;
+}
+
+.dashboard-card .stat-number {
+    font-size: 2.2rem;
+    font-weight: 600;
+}
+
+.dashboard-card .stat-label {
+    font-size: 1rem;
+    color: var(--text-light);
+}
+
+/* Estilo da Lista de Tarefas */
+.task-list-item {
+    display: flex;
+    align-items: center;
+    padding: 0.8rem 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.task-list-item:last-child {
+    border-bottom: none;
+}
+
+.task-list-item .task-name {
+    font-weight: 500;
+}
+
+.task-list-item .task-due-date {
+    font-size: 0.9rem;
+    color: var(--text-light);
+    margin-left: auto;
+}
+
+.task-list-item .task-type-badge {
+    padding: 3px 10px;
+    border-radius: 12px;
+    color: white;
+    font-size: 0.8em;
+    margin-left: 1rem;
+    background-color: var(--secondary-color);
+}
+
+.section-title {
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    margin-top: 2rem;
 }

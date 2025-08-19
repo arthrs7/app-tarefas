@@ -1,6 +1,14 @@
 // filepath: c:\Users\Alunos\Documents\Arthur 2025 tlgd\Gerenciador de Tarefas Att\app-tarefas\Models\Tarefa.cs
 using System.ComponentModel.DataAnnotations;
 namespace app_tarefas.Models;
+
+public enum StatusTarefa
+{
+    AFazer,
+    EmAndamento,
+    Concluida
+}
+
 public class Tarefa
 {
     [Key]
@@ -29,6 +37,10 @@ public class Tarefa
     public int TipoId { get; set; }
     public Tipo? Tipo { get; set; }
     public bool Concluida { get; set; } = false;
+    public StatusTarefa Status { get; set; } = StatusTarefa.AFazer;
 
+    // --- LINHA CORRIGIDA ---
+    public string UsuarioId { get; set; }
+    public ApplicationUser? Usuario { get; set; }
     public Tarefa() { DataCriacao = DateTime.Now; }
 }

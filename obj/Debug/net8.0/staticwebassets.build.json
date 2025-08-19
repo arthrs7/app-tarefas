@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "ijq1qBQodePjEep0kqrRGIvGv/Hb+zunYTyUpM/ZEBg=",
+  "Hash": "6cp7NOv+5WjTKRdlWXiFEj7n9t2R06p9WvOWTN5iIDM=",
   "Source": "app-tarefas",
   "BasePath": "_content/app-tarefas",
   "Mode": "Default",
@@ -1291,8 +1291,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "ScopedCss",
       "AssetTraitValue": "ApplicationBundle",
-      "Fingerprint": "ctlj1r0zaj",
-      "Integrity": "0F0AXV9zaR7k5tKoJ6UQXJkU8MhFEZYBwKAUwd+0GgI=",
+      "Fingerprint": "smrx1wx98p",
+      "Integrity": "3ITMJ7CuR2CjcjrqTKjKqk7+Ro1BLmOzc6RPtFo85wk=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "C:\\Users\\Alunos\\Documents\\Arthur 2025 tlgd\\Gerenciador de Tarefas Att\\app-tarefas\\obj\\Debug\\net8.0\\scopedcss\\bundle\\app-tarefas.styles.css"
@@ -1312,8 +1312,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "ScopedCss",
       "AssetTraitValue": "ProjectBundle",
-      "Fingerprint": "ctlj1r0zaj",
-      "Integrity": "0F0AXV9zaR7k5tKoJ6UQXJkU8MhFEZYBwKAUwd+0GgI=",
+      "Fingerprint": "smrx1wx98p",
+      "Integrity": "3ITMJ7CuR2CjcjrqTKjKqk7+Ro1BLmOzc6RPtFo85wk=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "C:\\Users\\Alunos\\Documents\\Arthur 2025 tlgd\\Gerenciador de Tarefas Att\\app-tarefas\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\app-tarefas.bundle.scp.css"
@@ -1333,8 +1333,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "c2tiyv64ts",
-      "Integrity": "pAGv4ietcJNk/EwsQZ5BN9+K4MuNYS2a9wl4Jw+q9D0=",
+      "Fingerprint": "kkx27monqw",
+      "Integrity": "dNX6SS/XXRJ7aXeZENhVZZHRn48JSluAhUcEXuk8O9w=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\css\\site.css"
@@ -2591,7 +2591,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "1399"
+          "Value": "1669"
         },
         {
           "Name": "Content-Type",
@@ -2599,11 +2599,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"0F0AXV9zaR7k5tKoJ6UQXJkU8MhFEZYBwKAUwd+0GgI=\""
+          "Value": "\"3ITMJ7CuR2CjcjrqTKjKqk7+Ro1BLmOzc6RPtFo85wk=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 11 Aug 2025 19:47:25 GMT"
+          "Value": "Mon, 18 Aug 2025 19:37:30 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2613,12 +2613,12 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-0F0AXV9zaR7k5tKoJ6UQXJkU8MhFEZYBwKAUwd+0GgI="
+          "Value": "sha256-3ITMJ7CuR2CjcjrqTKjKqk7+Ro1BLmOzc6RPtFo85wk="
         }
       ]
     },
     {
-      "Route": "app-tarefas.ctlj1r0zaj.bundle.scp.css",
+      "Route": "app-tarefas.smrx1wx98p.bundle.scp.css",
       "AssetFile": "C:\\Users\\Alunos\\Documents\\Arthur 2025 tlgd\\Gerenciador de Tarefas Att\\app-tarefas\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\app-tarefas.bundle.scp.css",
       "Selectors": [],
       "ResponseHeaders": [
@@ -2628,7 +2628,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "1399"
+          "Value": "1669"
         },
         {
           "Name": "Content-Type",
@@ -2636,11 +2636,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"0F0AXV9zaR7k5tKoJ6UQXJkU8MhFEZYBwKAUwd+0GgI=\""
+          "Value": "\"3ITMJ7CuR2CjcjrqTKjKqk7+Ro1BLmOzc6RPtFo85wk=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 11 Aug 2025 19:47:25 GMT"
+          "Value": "Mon, 18 Aug 2025 19:37:30 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2650,7 +2650,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "ctlj1r0zaj"
+          "Value": "smrx1wx98p"
         },
         {
           "Name": "label",
@@ -2658,12 +2658,12 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-0F0AXV9zaR7k5tKoJ6UQXJkU8MhFEZYBwKAUwd+0GgI="
+          "Value": "sha256-3ITMJ7CuR2CjcjrqTKjKqk7+Ro1BLmOzc6RPtFo85wk="
         }
       ]
     },
     {
-      "Route": "app-tarefas.ctlj1r0zaj.styles.css",
+      "Route": "app-tarefas.smrx1wx98p.styles.css",
       "AssetFile": "C:\\Users\\Alunos\\Documents\\Arthur 2025 tlgd\\Gerenciador de Tarefas Att\\app-tarefas\\obj\\Debug\\net8.0\\scopedcss\\bundle\\app-tarefas.styles.css",
       "Selectors": [],
       "ResponseHeaders": [
@@ -2673,7 +2673,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "1399"
+          "Value": "1669"
         },
         {
           "Name": "Content-Type",
@@ -2681,11 +2681,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"0F0AXV9zaR7k5tKoJ6UQXJkU8MhFEZYBwKAUwd+0GgI=\""
+          "Value": "\"3ITMJ7CuR2CjcjrqTKjKqk7+Ro1BLmOzc6RPtFo85wk=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 11 Aug 2025 19:47:25 GMT"
+          "Value": "Mon, 18 Aug 2025 19:37:30 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2695,7 +2695,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "ctlj1r0zaj"
+          "Value": "smrx1wx98p"
         },
         {
           "Name": "label",
@@ -2703,7 +2703,7 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-0F0AXV9zaR7k5tKoJ6UQXJkU8MhFEZYBwKAUwd+0GgI="
+          "Value": "sha256-3ITMJ7CuR2CjcjrqTKjKqk7+Ro1BLmOzc6RPtFo85wk="
         }
       ]
     },
@@ -2718,7 +2718,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "1399"
+          "Value": "1669"
         },
         {
           "Name": "Content-Type",
@@ -2726,11 +2726,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"0F0AXV9zaR7k5tKoJ6UQXJkU8MhFEZYBwKAUwd+0GgI=\""
+          "Value": "\"3ITMJ7CuR2CjcjrqTKjKqk7+Ro1BLmOzc6RPtFo85wk=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 11 Aug 2025 19:47:25 GMT"
+          "Value": "Mon, 18 Aug 2025 19:37:30 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2740,52 +2740,7 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-0F0AXV9zaR7k5tKoJ6UQXJkU8MhFEZYBwKAUwd+0GgI="
-        }
-      ]
-    },
-    {
-      "Route": "css/site.c2tiyv64ts.css",
-      "AssetFile": "C:\\Users\\Alunos\\Documents\\Arthur 2025 tlgd\\Gerenciador de Tarefas Att\\app-tarefas\\wwwroot\\css\\site.css",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "362"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/css"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"pAGv4ietcJNk/EwsQZ5BN9+K4MuNYS2a9wl4Jw+q9D0=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Wed, 06 Aug 2025 18:12:34 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "c2tiyv64ts"
-        },
-        {
-          "Name": "label",
-          "Value": "css/site.css"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-pAGv4ietcJNk/EwsQZ5BN9+K4MuNYS2a9wl4Jw+q9D0="
+          "Value": "sha256-3ITMJ7CuR2CjcjrqTKjKqk7+Ro1BLmOzc6RPtFo85wk="
         }
       ]
     },
@@ -2800,7 +2755,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "362"
+          "Value": "2283"
         },
         {
           "Name": "Content-Type",
@@ -2808,11 +2763,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"pAGv4ietcJNk/EwsQZ5BN9+K4MuNYS2a9wl4Jw+q9D0=\""
+          "Value": "\"dNX6SS/XXRJ7aXeZENhVZZHRn48JSluAhUcEXuk8O9w=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 06 Aug 2025 18:12:34 GMT"
+          "Value": "Mon, 18 Aug 2025 17:08:49 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2822,7 +2777,52 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-pAGv4ietcJNk/EwsQZ5BN9+K4MuNYS2a9wl4Jw+q9D0="
+          "Value": "sha256-dNX6SS/XXRJ7aXeZENhVZZHRn48JSluAhUcEXuk8O9w="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.kkx27monqw.css",
+      "AssetFile": "C:\\Users\\Alunos\\Documents\\Arthur 2025 tlgd\\Gerenciador de Tarefas Att\\app-tarefas\\wwwroot\\css\\site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2283"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"dNX6SS/XXRJ7aXeZENhVZZHRn48JSluAhUcEXuk8O9w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 18 Aug 2025 17:08:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "kkx27monqw"
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-dNX6SS/XXRJ7aXeZENhVZZHRn48JSluAhUcEXuk8O9w="
         }
       ]
     },

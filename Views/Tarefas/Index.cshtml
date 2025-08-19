@@ -1,0 +1,142 @@
+@model IEnumerable<app_tarefas.Models.Tarefa>
+@inject Microsoft.AspNetCore.Antiforgery.IAntiforgery antiforgery
+@{
+    ViewData["Title"] = "Quadro de Tarefas";
+    var token = antiforgery.GetAndStoreTokens(Context).RequestToken;
+}
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+<style>
+    .kanban-column { min-height: 400px; background-color: rgba(0,0,0,0.02); border-radius: 8px; }
+    .task-card { cursor: grab; }
+    .task-card:active { cursor: grabbing; }
+    .task-card.dragging { opacity: 0.5; box-shadow: none; }
+    .drop-zone { min-height: 100px; border: 2px dashed var(--border-color); transition: background-color 0.2s; }
+    .drop-zone.over { background-color: #e2f0fe; }
+</style>
+
+<div class="container-fluid main-content">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2>@ViewData["Title"]</h2>
+        <a asp-action="Create" class="btn btn-primary">Criar Nova Tarefa</a>
+    </div>
+
+    <div class="row">
+        <!-- Coluna A Fazer -->
+        <div class="col-md-4">
+            <h4 class="section-title text-center">A Fazer</h4>
+            <div class="kanban-column drop-zone p-3" data-status="AFazer">
+                @foreach (var item in Model.Where(t => t.Status == StatusTarefa.AFazer))
+                {
+                    <div class="dashboard-card mb-3 task-card" draggable="true" data-id="@item.Id">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <strong class="d-block mb-1">@item.Nome</strong>
+                            <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-outline-primary ms-2" title="Editar">
+                                <i class="bi bi-pencil"></i> Editar
+                            </a>
+                        </div>
+                        <p class="text-muted small mb-2">@item.Descricao</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <small>Prazo: @(item.DataConclusao?.ToString("dd/MM") ?? "N/D")</small>
+                            <span class="task-type-badge">@item.Tipo?.Nome</span>
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+
+        <!-- Coluna Em Andamento -->
+        <div class="col-md-4">
+            <h4 class="section-title text-center">Em Andamento</h4>
+            <div class="kanban-column drop-zone p-3" data-status="EmAndamento">
+                @foreach (var item in Model.Where(t => t.Status == StatusTarefa.EmAndamento))
+                {
+                    <div class="dashboard-card mb-3 task-card" draggable="true" data-id="@item.Id">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <strong class="d-block mb-1">@item.Nome</strong>
+                            <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-outline-primary ms-2" title="Editar">
+                                <i class="bi bi-pencil"></i> Editar
+                            </a>
+                        </div>
+                        <p class="text-muted small mb-2">@item.Descricao</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <small>Prazo: @(item.DataConclusao?.ToString("dd/MM") ?? "N/D")</small>
+                            <span class="task-type-badge">@item.Tipo?.Nome</span>
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+
+        <!-- Coluna Concluídas -->
+        <div class="col-md-4">
+            <h4 class="section-title text-center">Concluídas</h4>
+            <div class="kanban-column drop-zone p-3" data-status="Concluida">
+                @foreach (var item in Model.Where(t => t.Status == StatusTarefa.Concluida))
+                {
+                    <div class="dashboard-card mb-3 task-card" draggable="true" data-id="@item.Id" style="opacity:0.7">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <strong class="d-block mb-1">@item.Nome</strong>
+                            <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-outline-primary ms-2" title="Editar">
+                                <i class="bi bi-pencil"></i> Editar
+                            </a>
+                        </div>
+                        <p class="text-muted small mb-2">@item.Descricao</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <small>Prazo: @(item.DataConclusao?.ToString("dd/MM") ?? "N/D")</small>
+                            <span class="task-type-badge">@item.Tipo?.Nome</span>
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const tasks = document.querySelectorAll('.task-card');
+        const dropZones = document.querySelectorAll('.drop-zone');
+        let draggedTask = null;
+
+        tasks.forEach(task => {
+            task.addEventListener('dragstart', (e) => {
+                draggedTask = e.target;
+                setTimeout(() => e.target.classList.add('dragging'), 0);
+            });
+
+            task.addEventListener('dragend', () => {
+                draggedTask.classList.remove('dragging');
+                draggedTask = null;
+            });
+        });
+
+        dropZones.forEach(zone => {
+            zone.addEventListener('dragover', (e) => { e.preventDefault(); zone.classList.add('over'); });
+            zone.addEventListener('dragleave', () => { zone.classList.remove('over'); });
+            zone.addEventListener('drop', (e) => {
+                e.preventDefault();
+                zone.classList.remove('over');
+                if (draggedTask) {
+                    zone.appendChild(draggedTask);
+                    const taskId = draggedTask.dataset.id;
+                    const newStatus = zone.dataset.status;
+                    
+                    fetch('/Tarefas/AtualizarStatus', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/x-www-form-urlencoded',
+                            'RequestVerificationToken': '@token'
+                        },
+                        body: `tarefaId=${taskId}&novoStatus=${newStatus}`
+                    }).then(response => {
+                        if (!response.ok) { alert('Falha ao atualizar a tarefa.'); }
+                    });
+                }
+            });
+        });
+    });
+</script>
+}

@@ -1,11 +1,119 @@
-﻿@{
-    ViewData["Title"] = "Home Page";
+﻿@model app_tarefas.Models.ViewModels.DashboardViewModel
+@{
+    ViewData["Title"] = "Meu Dashboard";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+<div class="container-fluid main-content">
+    <!-- Saudação -->
+    <div class="mb-4">
+        <h2>Olá, @Model.NomeDeExibicao!</h2>
+        <p class="text-muted">Aqui está um resumo das suas atividades.</p>
+    </div>
+
+    <!-- Cards de Estatísticas -->
+    <div class="row">
+        <div class="col-md-3 mb-4">
+            <div class="dashboard-card text-center">
+                <div class="stat-number">@Model.TarefasParaHoje</div>
+                <div class="stat-label">Para Hoje</div>
+            </div>
+        </div>
+        <div class="col-md-3 mb-4">
+            <div class="dashboard-card text-center text-danger">
+                <div class="stat-number">@Model.TarefasAtrasadas</div>
+                <div class="stat-label">Atrasadas</div>
+            </div>
+        </div>
+        <div class="col-md-3 mb-4">
+            <div class="dashboard-card text-center">
+                <div class="stat-number">@Model.TarefasProximos7Dias</div>
+                <div class="stat-label">Próximos 7 Dias</div>
+            </div>
+        </div>
+        <div class="col-md-3 mb-4">
+            <div class="dashboard-card text-center text-success">
+                <div class="stat-number">@Model.TarefasConcluidas</div>
+                <div class="stat-label">Concluídas</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <!-- Lista de Tarefas Recentes -->
+        <div class="col-lg-7 mb-4">
+            <h4 class="section-title">Próximas Tarefas</h4>
+            <div class="dashboard-card">
+                <ul class="list-unstyled mb-0">
+                    @if (Model.ListaTarefasRecentes.Any())
+                    {
+                        foreach (var tarefa in Model.ListaTarefasRecentes)
+                        {
+                            <li class="task-list-item">
+                                <span class="task-name">@tarefa.Nome</span>
+                                <span class="task-due-date">
+                                    @(tarefa.DataConclusao?.ToString("dd/MM") ?? "Sem prazo")
+                                </span>
+                                <span class="task-type-badge" style="background-color: #50e3c2;">@tarefa.Tipo?.Nome</span>
+                            </li>
+                        }
+                    }
+                    else
+                    {
+                        <li class="text-center text-muted p-4">Você está em dia! Nenhuma tarefa pendente por aqui.</li>
+                    }
+                </ul>
+            </div>
+        </div>
+
+        <!-- Gráfico de Tarefas por Tipo -->
+        <div class="col-lg-5 mb-4">
+            <h4 class="section-title">Tarefas por Tipo</h4>
+            <div class="dashboard-card">
+                <canvas id="tarefasPorTipoChart" style="min-height: 250px;"></canvas>
+            </div>
+        </div>
+    </div>
 </div>
 
-@Model.DataCriacao.ToString("dd/MM/yyyy HH:mm")
-@Model.DataConclusao?.ToString("dd/MM/yyyy HH:mm")
+@section Scripts {
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const ctx = document.getElementById('tarefasPorTipoChart').getContext('2d');
+            
+            const data = @Html.Raw(Json.Serialize(Model.TarefasPorTipo));
+            const labels = Object.keys(data);
+            const values = Object.values(data);
+
+            if (labels.length > 0) {
+                new Chart(ctx, {
+                    type: 'doughnut',
+                    data: {
+                        labels: labels,
+                        datasets: [{
+                            label: 'Tarefas',
+                            data: values,
+                            backgroundColor: [
+                                '#4a90e2', '#50e3c2', '#f5a623', '#bd10e0', '#7ed321', '#f8e71c', '#d0021b'
+                            ],
+                            hoverOffset: 4
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: { legend: { position: 'top' } }
+                    }
+                });
+            } else {
+                const canvas = document.getElementById('tarefasPorTipoChart');
+                const context = canvas.getContext('2d');
+                context.textAlign = 'center';
+                context.textBaseline = 'middle';
+                context.font = '16px "Segoe UI"';
+                context.fillStyle = '#888';
+                context.fillText('Sem dados para exibir', canvas.width / 2, canvas.height / 2);
+            }
+        });
+    </script>
+}

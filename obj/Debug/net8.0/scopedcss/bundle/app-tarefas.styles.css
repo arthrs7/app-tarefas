@@ -62,3 +62,18 @@ a.nav-link.text-dark:hover[b-83tw82cmrx] {
   color: #0077cc;
   text-decoration: underline;
 }
+
+li.nav-item[b-83tw82cmrx] {
+  display: inline-block;
+  margin-right: 10px;
+}
+
+a.nav-link.text-dark[b-83tw82cmrx] {
+  color: #343a40;
+  text-decoration: none;
+}
+
+a.nav-link.text-dark:hover[b-83tw82cmrx] {
+  color: #0077cc;
+  text-decoration: underline;
+}
